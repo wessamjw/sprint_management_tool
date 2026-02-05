@@ -1,0 +1,10 @@
+# Generated files (folders exports/ and snapshots/ stay, contents ignored)
+exports/*
+!exports/.gitkeep
+snapshots/*
+!snapshots/.gitkeep
+
+__pycache__/
+*.pyc
+*.pyo
+
